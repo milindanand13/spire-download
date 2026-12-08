@@ -43,4 +43,4 @@ Only continue if you got the link from spiretool.com or from someone you know. N
 
 ---
 
-This repo only hosts the download. Spire's code is private. Made by a team of four students as a class project.
+This repo only hosts the download. Spire's code is private. Made by Dhruv Bapu Korasala, Milind Anand, Sabrina Tesalona and Valerie Obereder, as a class project at The New School.
