@@ -11,6 +11,10 @@
 
 ![Spire's home page: saved pictures arranged in a ring by Form, Texture, Typography, Color and Content](media/spire-home.jpg)
 
+**Launch film**, 63 seconds. Turn the sound on.
+
+https://github.com/user-attachments/assets/8e7e2d74-0f9d-4961-8c2d-cb4c8ef74a92
+
 Spire gathers the inspiration you've saved everywhere (screenshots, Pinterest, Instagram, Are.na, X bookmarks, folders) into one library on your Mac, and finds the right one when you need it, by words or by picture. When you start a project, it builds piles of references you can send to FigJam.
 
 Your library stays on your Mac. There is no Spire account.
