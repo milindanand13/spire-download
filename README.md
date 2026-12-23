@@ -27,7 +27,7 @@ Open Terminal (press Command and Space, type Terminal, press Return), paste this
 curl -fsSL https://spiretool.com/install.sh | bash
 ```
 
-It downloads Spire, checks it against its published checksum, copies it into Applications and opens it. Spire updates itself after that. To read the script first: [install.sh](https://spiretool.com/install.sh).
+It downloads Spire, checks it against its published checksum, copies it into Applications and opens it. To get a newer version later, click "Update now" in Spire. To read the script first: [install.sh](https://spiretool.com/install.sh).
 
 ## Or download the app
 
